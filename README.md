@@ -16,3 +16,20 @@
 
 📫 Reach me:
 📧 ayeshahassan2604@gmail.com
+
+## Skills
+
+- C++
+- Python
+- HTML5
+- CSS
+- Object-Oriented Programming
+- Data Structures & Algorithms
+- Git & GitHub
+
+
+## Goals
+
+- Build real-world projects
+- Improve problem-solving skills
+- Gain industry experience through internships
