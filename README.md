@@ -1,4 +1,4 @@
-# Hi, I'm Ayesha Hassan 👋
+# Hi, I'm Ayesha Khisal👋
 
 🎓 Software Engineering Student at Mohammad Ali Jinnah University
 
