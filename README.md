@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Ayesha Hassan 👋
 
-<!--
-**ayeshahassan12/ayeshahassan12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Software Engineering Student at Mohammad Ali Jinnah University
 
-Here are some ideas to get you started:
+💻 Currently Learning:
+- C++
+- Python
+- HTML
+- CSS
+- Data Structures & Algorithms
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently Working On:
+- Web Development
+- C++ Projects
+- Git & GitHub
+
+📫 Reach me:
+📧 ayeshahassan2604@gmail.com
