@@ -8,10 +8,15 @@
 - HTML
 - CSS
 - Data Structures & Algorithms
+- Flutter Developer
+- Andriod Developer
+- IO's Developer
+  
 
 🌱 Currently Working On:
 - Web Development
 - C++ Projects
+- App development
 - Git & GitHub
 
 📫 Reach me:
